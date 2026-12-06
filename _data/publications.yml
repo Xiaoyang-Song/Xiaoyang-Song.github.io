@@ -1,0 +1,121 @@
+# Each paper is one entry. Order within each `type` = display order.
+#   type:     journal | conference | review | preprint   (sections on the Publications page)
+#             review = under review / working papers
+#   authors:  "X. Song" is bolded automatically (matches author.short_name in _config.yml).
+#             Add * after a name for equal contribution; a footnote is added automatically.
+#   selected: true  -> also shown on the home page
+#   note:     optional badge (award, "Oral", ...)
+#   links:    any label -> URL pairs
+
+# ---------------- Journal publications ----------------
+- type: journal
+  title: "Uncertainty-Aware Out-of-Distribution Detection with Gaussian Processes"
+  authors: ["X. Song", "C.L. Sung", "A. Kusari", "Y. Chen", "W. Sun"]
+  venue: "Technometrics"
+  details: "68(4), 811–820"
+  year: 2026
+  url: "https://www.tandfonline.com/doi/full/10.1080/00401706.2026.2682179"
+  selected: true
+  links:
+    Paper: "https://www.tandfonline.com/doi/full/10.1080/00401706.2026.2682179"
+
+- type: journal
+  title: "SEE-OoD: Supervised Exploration for Enhanced Out-of-Distribution Detection"
+  authors: ["X. Song", "W. Sun", "M. Nouiehed", "R. Al Kontar", "J. Jin"]
+  venue: "Technometrics"
+  details: "68(4), 776–787"
+  year: 2026
+  url: "https://doi.org/10.1080/00401706.2026.2672595"
+  note: "Winner, 2025 IISE QCRE Best Student Paper Competition"
+  selected: true
+  links:
+    Paper: "https://doi.org/10.1080/00401706.2026.2672595"
+
+- type: journal
+  title: "Quality-Ensured In-Situ Process Monitoring Using Deep Canonical Correlation Analysis"
+  authors: ["X. Song", "W. Sun", "J. Jin"]
+  venue: "Technometrics"
+  details: "1–13"
+  year: 2026
+  url: "https://doi.org/10.1080/00401706.2026.2719486"
+  selected: true
+  links:
+    Paper: "https://doi.org/10.1080/00401706.2026.2719486"
+
+- type: journal
+  title: "Pedestrian Injury Case Reconstruction through Data Fusion and Machine Learning"
+  authors: ["X. Song", "W. Sun", "J. Hu", "C. Flannagan", "J. Karlow", "P. Bowman", "I. Farooq", "A. Kalra"]
+  venue: "STAPP Car Crash Journal"
+  year: 2025
+  url: "https://pubmed.ncbi.nlm.nih.gov/41428893/"
+  note: "3rd Place, 2025 STAPP Best Student Paper Competition"
+  selected: true
+  links:
+    PubMed: "https://pubmed.ncbi.nlm.nih.gov/41428893/"
+
+# ---------------- Conference & workshop papers ----------------
+- type: conference
+  title: "Self-Assessment Tests are Unreliable Measures of LLM Personality"
+  authors: ["A. Gupta*", "X. Song*", "G. Anumanchipalli"]
+  venue: "Proceedings of the 7th BlackboxNLP Workshop at EMNLP"
+  details: "pp. 301–314"
+  year: 2024
+  url: "https://aclanthology.org/2024.blackboxnlp-1.20/"
+  links:
+    Paper: "https://aclanthology.org/2024.blackboxnlp-1.20/"
+
+# ---------------- Under review & working papers ----------------
+- type: review
+  title: "Uncertainty-Aware Digital Twin for Layer-Wise Control of Laser Powder Bed Fusion"
+  authors: ["X. Song", "C. Dou", "W. Sun", "J. Jin"]
+  venue: "Working paper"
+  year: 2026
+
+- type: review
+  title: "A Federated Learning Digital Twin Framework for EV Battery State-of-Health Prediction Using EIS-Derived Equivalent Circuit Model Features"
+  authors: ["H. Liu", "X. Song", "J. Jin"]
+  venue: "Working paper"
+  year: 2026
+
+- type: review
+  title: "StreamNet: A Spatio-Temporal Graph Neural Network for Downstream Dimensional Prediction in Multistage Body Assembly"
+  authors: ["R. Li*", "X. Song*", "J. Jin"]
+  venue: "Working paper"
+  year: 2026
+
+- type: review
+  title: "Pedestrian Protection via Integrative Safety System and Vehicle Trajectory Simulation"
+  authors: ["W. Sun", "X. Song", "A. Kusari", "J. Hu", "A.A. Almutairi", "I. Farooq", "A. Kalra"]
+  venue: "Working paper"
+  year: 2026
+
+- type: review
+  title: "Beyond Fitting Accuracy: Task-Aware Equivalent Circuit Model Selection for Battery Health Estimation"
+  authors: ["Z. Zhang*", "X. He*", "H. Liu", "X. Song", "J. Jin"]
+  venue: "Working paper"
+  year: 2026
+
+- type: review
+  title: "Agentic Evaluation of AI Agents for Data Matching: A Multi-Metric Calibration Framework"
+  authors: ["S. Kulkarni", "K. Mohebbizadeh", "X. Song"]
+  venue: "Working paper"
+  year: 2026
+
+# ---------------- Preprints ----------------
+- type: preprint
+  title: "Identifying Multiple Personalities in Large Language Models with External Evaluation"
+  authors: ["X. Song", "Y. Adachi", "J. Feng", "M. Lin", "L. Yu", "F. Li", "A. Gupta", "G. Anumanchipalli", "S. Kaur"]
+  venue: "Preprint"
+  year: 2024
+  url: "https://arxiv.org/abs/2402.14805"
+  links:
+    arXiv: "https://arxiv.org/abs/2402.14805"
+
+- type: preprint
+  title: "Have Large Language Models Developed a Personality?: Applicability of Self-Assessment Tests in Measuring Personality in LLMs"
+  authors: ["X. Song", "A. Gupta", "K. Mohebbizadeh", "S. Hu", "A. Singh"]
+  venue: "Preprint"
+  year: 2023
+  url: "https://arxiv.org/abs/2305.14693"
+  links:
+    arXiv: "https://arxiv.org/abs/2305.14693"

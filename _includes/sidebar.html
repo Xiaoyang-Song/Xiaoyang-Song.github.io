@@ -1,0 +1,16 @@
+{% assign a = site.author %}
+<aside class="profile">
+  <img class="avatar" src="{{ a.avatar | relative_url }}" alt="Photo of {{ a.name }}">
+  <h2 class="profile-name">{{ a.name }}</h2>
+  <p class="profile-role">{{ a.position }}<br>{{ a.department }}<br>{{ a.affiliation }}</p>
+  <ul class="profile-links">
+    {% if a.email %}<li><a href="mailto:{{ a.email }}">Academic Email</a></li>{% endif %}
+    {% if a.personal_email %}<li><a href="mailto:{{ a.personal_email }}">Personal Email</a></li>{% endif %}
+    {% if a.cv and a.cv != "" %}<li><a href="{{ a.cv | relative_url }}">CV</a></li>{% endif %}
+    {% if a.google_scholar != "" %}<li><a href="{{ a.google_scholar }}">Google Scholar</a></li>{% endif %}
+    {% if a.github != "" %}<li><a href="{{ a.github }}">GitHub</a></li>{% endif %}
+    {% if a.linkedin != "" %}<li><a href="{{ a.linkedin }}">LinkedIn</a></li>{% endif %}
+    {% if a.twitter != "" %}<li><a href="{{ a.twitter }}">X / Twitter</a></li>{% endif %}
+    {% if a.orcid != "" %}<li><a href="{{ a.orcid }}">ORCID</a></li>{% endif %}
+  </ul>
+</aside>

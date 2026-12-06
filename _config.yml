@@ -1,0 +1,47 @@
+# ---------------------------------------------------------------
+#  Site settings — edit these first
+# ---------------------------------------------------------------
+title: Xiaoyang Song
+description: Personal academic website of Xiaoyang Song.
+url: ""          # e.g. https://xysong.github.io
+baseurl: ""      # leave empty for a user site (username.github.io)
+
+author:
+  name: Xiaoyang Song
+  # The exact string used for you in author lists; it is bolded automatically.
+  short_name: X. Song
+  position: 4th-year Ph.D. Candidate
+  affiliation: University of Michigan
+  department: Industrial and Operations Engineering
+  avatar: /assets/img/profile.jpg
+  email: xysong@umich.edu            # academic contact
+  personal_email: xysong25@gmail.com # personal contact
+  cv: ""   # when ready: put the PDF at assets/files/cv.pdf, set this to /assets/files/cv.pdf, and re-add CV to nav
+  # Leave any link blank ("") to hide it.
+  google_scholar: ""   # https://scholar.google.com/citations?user=...
+  github: https://github.com/Xiaoyang-Song
+  linkedin: ""         # https://www.linkedin.com/in/...
+  twitter: ""          # https://x.com/...
+  orcid: ""            # https://orcid.org/...
+
+# Navigation (top bar). Order matters.
+nav:
+  - title: About
+    url: /
+  - title: Publications
+    url: /publications/
+  - title: Talks & Awards
+    url: /talks/
+  - title: Teaching
+    url: /teaching/
+
+# Number of news items shown on the home page
+news_limit: 4
+
+markdown: kramdown
+permalink: pretty
+exclude:
+  - README.md
+  - assets/img/originals
+  - Gemfile
+  - Gemfile.lock

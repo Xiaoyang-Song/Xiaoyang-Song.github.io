@@ -1,0 +1,13 @@
+# Newest first. `text` supports inline Markdown (links, bold, ...).
+- date: Nov 2025
+  text: "Presented at the **STAPP Car Crash Conference** in Atlanta and received **3rd Place** in the 2025 STAPP Best Student Paper Competition."
+- date: Oct 2025
+  text: "Invited talk at **INFORMS Annual 2025** on quality-ensured in-situ process monitoring with deep CCA."
+- date: Jun 2025
+  text: "SEE-OoD won the **2025 IISE QCRE Best Student Paper Competition**!"
+- date: May 2025
+  text: "Presented SEE-OoD at the Midwest Optimization & Statistical Learning Conference (MO&SL)."
+- date: Mar 2025
+  text: "Presented SEE-OoD at MSSISS 2025 in Ann Arbor."
+- date: Oct 2024
+  text: "Invited talk at **INFORMS Annual 2024** in Seattle."
