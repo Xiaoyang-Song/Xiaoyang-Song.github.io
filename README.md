@@ -31,3 +31,10 @@ jekyll serve --livereload
 1. Push this repo to GitHub. Name it `<username>.github.io` if you want the site at that address.
 2. In the repo, go to **Settings → Pages → Build and deployment**, choose **Deploy from a branch**, then select `main` and `/ (root)`.
 3. Set `url` in `_config.yml` to your site's address.
+
+## Image credits
+
+- `assets/img/logos/umich-urop.png`: UROP, University of Michigan (provided by site owner).
+- `assets/img/logos/northeastern-seal.png`: Northeastern University seal, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:NU_RGB_seal_R.png) (CC BY-SA 4.0), resized.
+
+Logos are trademarks of their institutions and are used here only to identify affiliations.

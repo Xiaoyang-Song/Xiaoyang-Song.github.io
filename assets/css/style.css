@@ -16,10 +16,10 @@
   --badge-bg: #fff6d6;
   --badge-text: #6e5200;
   --chip-bg: #f1f4f8;
-  --st-published: #1f5fbf;
-  --st-review: #d98e04;
-  --st-working: #7c4dcc;
-  --st-preprint: #94a0ae;
+  --st-published: #00274c;   /* Michigan navy */
+  --st-review: #c9a227;      /* muted maize-gold */
+  --st-working: #5a8f7b;     /* sage */
+  --st-preprint: #a3adb9;    /* cool grey */
   --shadow: 0 1px 2px rgba(16, 24, 40, .06), 0 8px 24px rgba(16, 24, 40, .06);
 
   --serif: "Source Serif 4", "Iowan Old Style", Georgia, serif;
@@ -39,9 +39,9 @@
   --badge-bg: rgba(255, 203, 5, .12);
   --badge-text: #ffd84d;
   --chip-bg: #1d232d;
-  --st-published: #6ea8ff;
-  --st-review: #f2b544;
-  --st-working: #b69cff;
+  --st-published: #8fb4e8;
+  --st-review: #ffcb05;
+  --st-working: #7fc2a7;
   --st-preprint: #6b7685;
   --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 8px 24px rgba(0, 0, 0, .3);
   color-scheme: dark;
@@ -151,8 +151,8 @@ main { max-width: 720px; }
    Home
    ================================================================= */
 .interests-label {
-  margin: 1.5rem 0 .6rem; font-size: .78rem; font-weight: 600;
-  letter-spacing: .08em; text-transform: uppercase; color: var(--faint);
+  margin: 1.75rem 0 .7rem; font-size: .86rem; font-weight: 700;
+  letter-spacing: .07em; text-transform: uppercase; color: var(--heading);
 }
 .interests { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; gap: 8px; }
 .interests li {
@@ -163,6 +163,42 @@ main { max-width: 720px; }
   content: ""; position: absolute; left: 0; top: 10px; bottom: 10px; width: 3px;
   border-radius: 0 2px 2px 0; background: var(--heading);
 }
+
+/* ---------- Research interests: methods / applications ---------- */
+.interests-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 12px; margin-bottom: 1rem; }
+.interest-panel {
+  position: relative; padding: 14px 16px 12px 20px; border-radius: 10px;
+  background: var(--bg-soft); border: 1px solid var(--border);
+}
+.interest-panel::before {
+  content: ""; position: absolute; left: 0; top: 14px; bottom: 14px; width: 3px;
+  border-radius: 0 2px 2px 0; background: var(--heading);
+}
+.interest-apps::before { background: var(--maize); }
+.interest-head { font-family: var(--serif); font-weight: 600; font-size: 1.02rem; color: var(--heading); margin-bottom: .4rem; }
+.interest-panel ul { list-style: none; padding: 0; margin: 0; }
+.interest-panel li { position: relative; padding: 4px 0 4px 14px; font-size: .93rem; line-height: 1.5; }
+.interest-panel li::before {
+  content: ""; position: absolute; left: 0; top: .82em; width: 5px; height: 5px; border-radius: 50%;
+  background: var(--faint);
+}
+.interest-panel li strong { font-weight: 600; }
+
+/* ---------- Industry callout (home) ---------- */
+.venture {
+  margin: 1.5rem 0 0; padding: 14px 18px; border-radius: 10px;
+  background: var(--bg-soft); border: 1px solid var(--border);
+}
+.venture-label {
+  display: block; margin-bottom: .35rem; font-size: .8rem; font-weight: 700;
+  letter-spacing: .07em; text-transform: uppercase; color: var(--heading);
+}
+.venture p { margin: 0; font-size: .95rem; line-height: 1.65; }
+.venture-name {
+  font-family: var(--serif); font-weight: 600; font-size: 1.08em; color: var(--heading);
+  text-decoration: underline; text-decoration-color: var(--maize); text-decoration-thickness: 2px; text-underline-offset: 3px;
+}
+.venture-name:hover { color: var(--link); }
 
 .news { list-style: none; padding: 0; margin: 0; }
 .news li {
@@ -180,13 +216,13 @@ main { max-width: 720px; }
 .pub {
   --status: var(--st-published);
   display: flex; gap: 14px; margin: 0 0 .6rem; padding: 12px 16px;
-  border-left: 3px solid var(--status); border-radius: 0 10px 10px 0;
+  border-left: 4px solid var(--status); border-radius: 0 10px 10px 0;
   transition: background-color .15s ease;
 }
 .pub-review   { --status: var(--st-review); }
 .pub-working  { --status: var(--st-working); }
 .pub-preprint { --status: var(--st-preprint); }
-.pub-num { color: var(--status) !important; }
+.pub-num { color: color-mix(in srgb, var(--status) 75%, var(--text)) !important; }
 
 .pub-legend {
   display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px;
@@ -195,7 +231,7 @@ main { max-width: 720px; }
   font-size: .84rem; color: var(--muted);
 }
 .pub-legend > span { display: inline-flex; align-items: center; gap: 7px; }
-.swatch { display: inline-block; width: 3px; height: 14px; border-radius: 2px; }
+.swatch { display: inline-block; width: 4px; height: 14px; border-radius: 2px; }
 .swatch-published { background: var(--st-published); }
 .swatch-review    { background: var(--st-review); }
 .swatch-working   { background: var(--st-working); }
@@ -224,9 +260,9 @@ main { max-width: 720px; }
 }
 .chip:hover { color: var(--link); border-color: var(--link); text-decoration: none; }
 .pub .chip {
-  color: var(--status);
-  background: color-mix(in srgb, var(--status) 9%, var(--bg));
-  border-color: color-mix(in srgb, var(--status) 30%, var(--bg));
+  color: color-mix(in srgb, var(--status) 70%, var(--text));
+  background: color-mix(in srgb, var(--status) 10%, var(--bg));
+  border-color: color-mix(in srgb, var(--status) 35%, var(--bg));
 }
 .pub a.chip:hover { color: var(--bg); background: var(--status); border-color: var(--status); }
 .pub .chip-static { cursor: default; }
@@ -267,10 +303,6 @@ main { max-width: 720px; }
 }
 .cv-list li:last-child { border-bottom: 0; }
 .cv-list li > span { white-space: nowrap; font-size: .9rem; }
-.course-code {
-  display: inline-block; min-width: 72px; margin-right: 10px;
-  font-weight: 600; font-size: .85rem; color: var(--heading);
-}
 
 /* =================================================================
    Awards (card grid)
@@ -295,6 +327,60 @@ main { max-width: 720px; }
 .award-hl { background: var(--badge-bg); border-color: color-mix(in srgb, var(--maize) 45%, var(--border)); }
 .award-hl .award-icon { background: var(--maize); color: #3d2e00; }
 .award-hl .award-year { color: var(--badge-text); }
+
+/* =================================================================
+   Teaching (course cards)
+   ================================================================= */
+.courses { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.course {
+  display: flex; align-items: center; gap: 18px; padding: 14px 16px;
+  border: 1px solid var(--border); border-radius: 12px; background: var(--bg);
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+.course:hover { border-color: color-mix(in srgb, var(--heading) 35%, var(--border)); box-shadow: var(--shadow); }
+.course-tile {
+  flex: none; width: 68px; height: 68px; border-radius: 10px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1;
+  background: color-mix(in srgb, var(--st-published) 10%, var(--bg));
+  color: var(--heading); border: 1px solid color-mix(in srgb, var(--st-published) 22%, var(--bg));
+}
+.course-dept { font-size: .68rem; font-weight: 600; letter-spacing: .12em; color: var(--muted); }
+.course-number { font-family: var(--serif); font-size: 1.55rem; font-weight: 600; margin-top: 4px; font-variant-numeric: lining-nums tabular-nums; }
+.course-body { min-width: 0; }
+.course-title { font-weight: 600; font-size: 1.02rem; line-height: 1.35; margin-bottom: .45rem; }
+.course-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.level-tag {
+  font-size: .7rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
+  color: var(--faint); margin-right: 4px;
+}
+.students {
+  display: inline-flex; align-items: center; gap: 5px; margin-right: 6px;
+  font-size: .8rem; font-weight: 500; color: var(--muted);
+}
+.students .icon { width: 14px; height: 14px; }
+.mentor-tile .icon { width: 28px; height: 28px; }
+.mentor-card { align-items: flex-start; }
+.logo-tile { background: #fff; border-color: var(--border); }
+.logo-tile img { width: 46px; height: 46px; object-fit: contain; display: block; }
+.logo-fill { overflow: hidden; padding: 0; border: 0; }
+.logo-fill img { width: 100%; height: 100%; object-fit: cover; }
+.course-title a { color: inherit; text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 3px; }
+.course-title a:hover { text-decoration-color: var(--link); color: var(--link); }
+.mentor-details { font-size: .88rem; color: var(--muted); margin-top: .45rem; }
+.mentor-details strong { color: var(--text); }
+.mentor-project { margin-top: .55rem; }
+.project-label {
+  display: block; font-size: .68rem; font-weight: 600; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--faint); margin-bottom: 1px;
+}
+.project-title { font-family: var(--serif); font-style: italic; font-size: 1.02rem; line-height: 1.4; color: var(--text); }
+.mentees { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: .45rem; font-size: .88rem; }
+.mentee strong { font-weight: 600; }
+.term {
+  font-size: .76rem; font-weight: 500; line-height: 1; padding: 6px 10px; border-radius: 999px;
+  background: var(--chip-bg); color: var(--muted); border: 1px solid var(--border);
+}
+.term-upcoming { background: transparent; color: var(--badge-text); border: 1px dashed color-mix(in srgb, var(--maize) 70%, var(--border)); }
 
 /* =================================================================
    Footer
@@ -330,5 +416,9 @@ main { max-width: 720px; }
   .pub-num { width: 28px; }
   .legend-note { margin-left: 0; }
   .awards { grid-template-columns: 1fr; }
+  .interests-grid { grid-template-columns: 1fr; }
+  .course { align-items: flex-start; gap: 14px; }
+  .course-tile { width: 56px; height: 56px; }
+  .course-number { font-size: 1.25rem; }
   .footer-inner { flex-direction: column; gap: 4px; }
 }

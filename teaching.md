@@ -1,13 +1,48 @@
 ---
 layout: default
-title: Teaching
+title: Teaching & Mentoring
 permalink: /teaching/
 ---
 
+{% assign courses = site.data.teaching %}
+
 <h2>Graduate Student Instructor</h2>
-<p class="lede">University of Michigan, Department of Industrial and Operations Engineering</p>
-<ul class="cv-list">
-{% for c in site.data.teaching %}
-  <li><div><span class="course-code">{{ c.code }}</span>{{ c.title }}</div><span class="muted">{{ c.terms }}</span></li>
+<p class="lede">Department of Industrial and Operations Engineering, University of Michigan</p>
+
+<ul class="courses">
+{% for c in courses %}
+  <li class="course">
+    <div class="course-tile course-{{ c.level | downcase }}">
+      <span class="course-dept">{{ c.dept }}</span>
+      <span class="course-number">{{ c.number }}</span>
+    </div>
+    <div class="course-body">
+      <div class="course-title">{{ c.title }}</div>
+      <div class="course-meta">
+        <span class="level-tag">{{ c.level }}</span>
+        {% if c.students %}<span class="students">{% include icon.html name="users" %}{{ c.students }} students</span>{% endif %}
+        {% for t in c.terms %}{% if c.upcoming contains t %}<span class="term term-upcoming">{{ t }} · Upcoming</span>{% else %}<span class="term">{{ t }}</span>{% endif %}{% endfor %}
+      </div>
+    </div>
+  </li>
+{% endfor %}
+</ul>
+
+<h2>Mentoring</h2>
+<ul class="courses">
+{% for m in site.data.mentoring %}
+  <li class="course mentor-card">
+    <div class="course-tile mentor-tile{% if m.logo %} logo-tile{% endif %}{% if m.logo_fill %} logo-fill{% endif %}">{% if m.logo %}<img src="{{ m.logo | relative_url }}" alt="{{ m.org }} logo" width="48" height="48"{% if m.logo_credit %} title="{{ m.logo_credit }}"{% endif %}>{% else %}{% include icon.html name=m.icon %}{% endif %}</div>
+    <div class="course-body">
+      <div class="course-title">{{ m.role }}{% if m.url %}, <a href="{{ m.url }}">{{ m.program }}</a>{% else %}, {{ m.program }}{% endif %}</div>
+      <div class="course-meta">
+        <span class="level-tag">{{ m.org }}</span>
+        {% if m.date %}<span class="term">{{ m.date }}</span>{% endif %}
+      </div>
+      {% if m.project %}<div class="mentor-project"><span class="project-label">Project</span><span class="project-title">{{ m.project }}</span></div>{% endif %}
+      {% if m.mentees %}<div class="mentees">{% for st in m.mentees %}<span class="mentee"><strong>{{ st.name }}</strong>{% if st.info %} <span class="muted">({{ st.info }})</span>{% endif %}</span>{% endfor %}</div>{% endif %}
+      {% if m.details %}<div class="mentor-details">{{ m.details | markdownify | remove: "<p>" | remove: "</p>" }}</div>{% endif %}
+    </div>
+  </li>
 {% endfor %}
 </ul>

@@ -1,13 +1,31 @@
-# Newest first. `terms` can list several semesters.
-- code: "IOE 474"
+# Newest first.
+#   dept / number: shown in the course tile (e.g. IOE / 474)
+#   level:         Undergraduate | Graduate
+#   terms:         list of semesters, newest first
+#   upcoming:      list of any terms in `terms` that haven't started yet (shown outlined)
+#   students:      class size (number)
+- dept: "IOE"
+  number: "474"
+  students: 100
   title: "Discrete-Event Simulation"
-  terms: "Winter 2027 (upcoming)"
-- code: "IOE 373"
+  level: "Undergraduate"
+  terms: ["Winter 2027"]
+  upcoming: ["Winter 2027"]
+- dept: "IOE"
+  number: "373"
+  students: 125
   title: "Data Analytics Tools and Techniques"
-  terms: "Fall 2026, Winter 2026"
-- code: "IOE 515"
+  level: "Undergraduate"
+  terms: ["Fall 2026", "Winter 2026"]
+- dept: "IOE"
+  number: "515"
+  students: 40
   title: "Stochastic Processes I"
-  terms: "Fall 2025"
-- code: "IOE 516"
+  level: "Graduate"
+  terms: ["Fall 2025"]
+- dept: "IOE"
+  number: "516"
+  students: 25
   title: "Stochastic Processes II"
-  terms: "Winter 2025"
+  level: "Graduate"
+  terms: ["Winter 2025"]

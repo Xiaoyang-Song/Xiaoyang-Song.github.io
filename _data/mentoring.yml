@@ -1,0 +1,35 @@
+# Newest first.
+#   logo:     optional image in assets/img/logos/ (shown instead of the icon)
+#   logo_fill: true -> logo fills the whole tile (for logos with their own background)
+#   logo_credit: optional attribution shown on hover (needed for CC-licensed images)
+#   icon:     flask | briefcase | users | star | ... (fallback when no logo)
+#   date:     optional, e.g. "2025 – present"
+#   project:  optional project title (shown in italics)
+#   mentees:  optional list of {name, info}
+#   details:  optional one-line description (Markdown allowed, e.g. **bold**)
+- role: "Research Mentor"
+  icon: flask
+  logo: /assets/img/logos/umich-urop.png
+  logo_fill: true
+  program: "Undergraduate Research Opportunity Program (UROP)"
+  org: "University of Michigan"
+  url: "https://lsa.umich.edu/urop"
+  date: "Sep 2026 – present"
+  project: "Robust Multimodal Machine Learning with Feature Decomposition with Applications in Manufacturing"
+  mentees:
+    - name: "Ke Zhong"
+      info: "Senior, Information Science"
+    - name: "Jason Zhang"
+      info: "Sophomore, Computer Science"
+- role: "Co-op Supervisor"
+  icon: briefcase
+  logo: /assets/img/logos/northeastern-seal.png
+  logo_credit: "Northeastern University seal, via Wikimedia Commons (CC BY-SA 4.0)"
+  program: "Northeastern University Cooperative Education Program"
+  org: "Northeastern University"
+  details: "Industry co-op project with **Ergonosis Inc.**"
+  date: "Aug 2026 – present"
+  project: "Permission-Aware Unification of Multi-Source Multimodal Data with LLM Agents"
+  mentees:
+    - name: "Tingyu Zhang"
+      info: "M.S. student, Computer Science"

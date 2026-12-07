@@ -7,15 +7,35 @@ title: About
 
 Hi! I am a fourth-year Ph.D. candidate in [Industrial and Operations Engineering](https://ioe.engin.umich.edu/) at the University of Michigan, where I am co-advised by Prof. Wenbo Sun ([UMTRI](https://www.umtri.umich.edu/)) and Prof. Judy Jin (IOE). Before that, I received an M.S. in Data Science from Columbia University and B.S. degrees in Computer Science and Mathematics from the University of Michigan.
 
-My research develops uncertainty-aware machine learning methods for reliable decision-making in engineering systems. My recent work spans out-of-distribution detection, in-situ process monitoring and quality control for advanced manufacturing, digital twins, and data-driven transportation safety.
+My research develops uncertainty-aware machine learning methods for reliable decision-making in engineering systems. My recent work spans Out-of-Distribution learning, in-situ process monitoring and quality control for advanced manufacturing, digital twins, and data-driven transportation safety.
 
 <p class="interests-label">Research interests</p>
 
-- Uncertainty quantification and out-of-distribution detection
-- Process monitoring and quality control in advanced manufacturing (additive manufacturing, multistage assembly)
-- Digital twins for manufacturing and EV battery systems
-- Machine learning for transportation and pedestrian safety
-{: .interests}
+<div class="interests-grid">
+  <div class="interest-panel">
+    <div class="interest-head">Methodology</div>
+    <ul>
+      <li>Uncertainty quantification</li>
+      <li>Out-of-Distribution learning</li>
+      <li>Multimodal and representation learning</li>
+      <li>Generative models, reinforcement learning, and agentic AI</li>
+      <li>Digital twins</li>
+    </ul>
+  </div>
+  <div class="interest-panel interest-apps">
+    <div class="interest-head">Applications</div>
+    <ul>
+      <li><strong>Advanced manufacturing:</strong> in-situ process monitoring and quality control, from additive manufacturing to multistage assembly</li>
+      <li><strong>Energy systems:</strong> EV battery health estimation</li>
+      <li><strong>Transportation systems:</strong> crash reconstruction and pedestrian protection</li>
+    </ul>
+  </div>
+</div>
+
+<div class="venture">
+  <span class="venture-label">Industry</span>
+  <p>I am also the co-founder and CTO of <a class="venture-name" href="https://ergonosis.tech/">Ergonosis Inc.</a>, where we build data infrastructure that turns scattered, messy records into clean, connected, and auditable data, with AI agents on top that put it to work.</p>
+</div>
 
 ## News
 
