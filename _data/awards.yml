@@ -1,15 +1,33 @@
 # Newest first.
-- name: "3rd Place, 2025 STAPP Best Student Paper Competition"
-  date: "2025"
-- name: "Winner, 2025 IISE QCRE Best Student Paper Competition"
-  date: "2025"
-- name: "Rackham Travel Grants"
-  date: "2023, 2024, 2025"
-- name: "Rackham Graduate Student Fellowship"
-  date: "2023"
-- name: "Highest Distinction, Class of 2022, University of Michigan (top 0.5%)"
-  date: "2022"
-- name: "James B. Angell Scholar, University of Michigan (top 2%)"
-  date: "2022"
-- name: "University Honors (4×), University of Wisconsin–Madison (top 5%)"
-  date: "2018–2020"
+#   icon:      trophy | medal | star | ribbon | plane
+#   highlight: true -> gold card (use for the most important awards)
+- title: "Winner"
+  org: "IISE QCRE Best Student Paper Competition"
+  year: "2025"
+  icon: trophy
+  highlight: true
+- title: "3rd Place"
+  org: "STAPP Best Student Paper Competition"
+  year: "2025"
+  icon: medal
+  highlight: true
+- title: "Rackham Travel Grants"
+  org: "Rackham Graduate School, University of Michigan"
+  year: "2023–2025"
+  icon: plane
+- title: "Rackham Graduate Student Fellowship"
+  org: "Rackham Graduate School, University of Michigan"
+  year: "2023"
+  icon: ribbon
+- title: "Highest Distinction"
+  org: "University of Michigan, Class of 2022 · top 0.5%"
+  year: "2022"
+  icon: star
+- title: "James B. Angell Scholar"
+  org: "University of Michigan · top 2%"
+  year: "2022"
+  icon: star
+- title: "University Honors ×4"
+  org: "University of Wisconsin–Madison · top 5%"
+  year: "2018–2020"
+  icon: star

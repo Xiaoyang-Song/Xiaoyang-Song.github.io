@@ -1,21 +1,26 @@
 {% assign p = include.pub %}
 {% assign joined = p.authors | join: "" %}
-<li class="pub{% if include.compact %} pub-compact{% endif %}">
-  <div class="pub-title">
-    {% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}
+{% case p.type %}{% when "journal", "conference" %}{% assign status = "published" %}{% when "review" %}{% if p.review_status %}{% assign status = "review" %}{% else %}{% assign status = "working" %}{% endif %}{% else %}{% assign status = "preprint" %}{% endcase %}
+<li class="pub pub-{{ status }}{% if include.compact %} pub-compact{% endif %}">
+  {% if include.label %}<span class="pub-num">{{ include.label }}</span>{% endif %}
+  <div class="pub-body">
+    <div class="pub-title">
+      {% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}
+    </div>
+    <div class="pub-authors">
+      {% for author in p.authors %}{% assign clean = author | remove: "*" %}{% assign shown = author | replace: "*", "<sup>*</sup>" %}{% if clean == site.author.short_name %}<strong class="me">{{ shown }}</strong>{% else %}{{ shown }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}{% if joined contains "*" and include.compact == nil %} <span class="pub-footnote">(<sup>*</sup>equal contribution)</span>{% endif %}
+    </div>
+    {% unless p.type == "review" %}
+    <div class="pub-venue">
+      <em>{{ p.venue }}</em>{% if p.details and include.compact == nil %}, {{ p.details }}{% endif %}, {{ p.year }}
+    </div>
+    {% endunless %}
+    {% if p.note or p.links or p.type == "review" %}
+    <div class="pub-meta">
+      {% if p.type == "review" %}<span class="chip chip-static">{% if p.review_status %}{{ p.review_status }}, <em>{{ p.venue }}</em>{% else %}{{ p.venue }}{% endif %} · {{ p.year }}</span>{% endif %}
+      {% if p.note %}{% include badge.html text=p.note %}{% endif %}
+      {% if p.links and include.compact == nil %}{% for link in p.links %}<a class="chip" href="{{ link[1] }}">{{ link[0] }}</a>{% endfor %}{% endif %}
+    </div>
+    {% endif %}
   </div>
-  <div class="pub-authors">
-    {% for author in p.authors %}{% assign clean = author | remove: "*" %}{% assign shown = author | replace: "*", "<sup>*</sup>" %}{% if clean == site.author.short_name %}<strong>{{ shown }}</strong>{% else %}{{ shown }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}{% if joined contains "*" and include.compact == nil %} <span class="pub-footnote">(<sup>*</sup>equal contribution)</span>{% endif %}{% if include.compact %}. <em>{{ p.venue }}</em>, {{ p.year }}.{% endif %}
-  </div>
-  {% unless include.compact %}
-  <div class="pub-venue">
-    <em>{{ p.venue }}</em>{% if p.details %}, {{ p.details }}{% endif %}, {{ p.year }}
-  </div>
-  {% endunless %}
-  {% if p.note %}<div class="pub-note"><span class="badge">{{ p.note }}</span></div>{% endif %}
-  {% if p.links and include.compact == nil %}
-  <div class="pub-links">
-    {% for link in p.links %}<a href="{{ link[1] }}">{{ link[0] }}</a>{% endfor %}
-  </div>
-  {% endif %}
 </li>

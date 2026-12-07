@@ -9,11 +9,13 @@ Hi! I am a fourth-year Ph.D. candidate in [Industrial and Operations Engineering
 
 My research develops uncertainty-aware machine learning methods for reliable decision-making in engineering systems. My recent work spans out-of-distribution detection, in-situ process monitoring and quality control for advanced manufacturing, digital twins, and data-driven transportation safety.
 
-My research interests include:
+<p class="interests-label">Research interests</p>
+
 - Uncertainty quantification and out-of-distribution detection
 - Process monitoring and quality control in advanced manufacturing (additive manufacturing, multistage assembly)
 - Digital twins for manufacturing and EV battery systems
 - Machine learning for transportation and pedestrian safety
+{: .interests}
 
 ## News
 
@@ -29,4 +31,4 @@ My research interests include:
 {% for pub in site.data.publications %}{% if pub.selected %}{% include publication.html pub=pub compact=true %}{% endif %}{% endfor %}
 </ul>
 
-<p><a href="{{ '/publications/' | relative_url }}">Full publication list &rarr;</a></p>
+<p class="more"><a href="{{ '/publications/' | relative_url }}">Full publication list &rarr;</a></p>

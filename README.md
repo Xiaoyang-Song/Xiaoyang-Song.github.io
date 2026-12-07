@@ -6,16 +6,18 @@ My personal academic website, built with [Jekyll](https://jekyllrb.com/) and hos
 
 | What | File |
 |---|---|
-| Name, affiliation, email, social links, nav | `_config.yml` |
+| Name, affiliation, emails, profile links, nav | `_config.yml` |
 | Bio and research interests | `index.md` |
 | News items | `_data/news.yml` |
-| Publications | `_data/publications.yml` (`selected: true` also shows a paper on the home page) |
-| Teaching and service | `teaching.md` |
+| Publications | `_data/publications.yml` (`type`: journal / conference / review / preprint; `selected: true` shows it on the home page) |
+| Talks | `_data/talks.yml` |
+| Awards | `_data/awards.yml` |
+| Teaching | `_data/teaching.yml` |
 | Profile photo | `assets/img/profile.jpg` (set by `author.avatar` in `_config.yml`) |
 | Other pictures | `assets/img/` (web-sized copies, reference as `/assets/img/name.jpg`) |
 | Full-resolution originals | `assets/img/originals/` (kept in the repo, but not published on the site) |
-| CV | `assets/files/cv.pdf` |
-| Colors and fonts | `assets/css/style.css` (the `:root` variables) |
+| CV | `assets/files/cv.pdf`, then set `author.cv` in `_config.yml` |
+| Colors and fonts | `assets/css/style.css` (the `:root` and `[data-theme="dark"]` variables) |
 
 ## Preview locally
 

@@ -5,19 +5,30 @@ permalink: /talks/
 ---
 
 <h2>Talks</h2>
-<ul class="talks">
+<ol class="timeline">
 {% for t in site.data.talks %}
-  <li class="talk">
-    <div class="talk-title">“{{ t.title }}”</div>
-    <div class="talk-meta">{{ t.role }}, <em>{{ t.event }}</em> · {{ t.location }} · {{ t.date }}</div>
-    {% if t.note %}<div class="pub-note"><span class="badge">{{ t.note }}</span></div>{% endif %}
+  <li>
+    <div class="tl-date">{{ t.date }}</div>
+    <div class="tl-body">
+      <div class="talk-title">{{ t.title }}</div>
+      <div class="talk-meta">{{ t.role }} · <em>{{ t.event }}</em></div>
+      <div class="talk-loc">{% include icon.html name="pin" %}{{ t.location }}</div>
+      {% if t.note %}<div class="pub-meta">{% include badge.html text=t.note %}</div>{% endif %}
+    </div>
   </li>
 {% endfor %}
-</ul>
+</ol>
 
 <h2>Awards &amp; Honors</h2>
-<ul class="cv-list">
+<ul class="awards">
 {% for a in site.data.awards %}
-  <li><div>{{ a.name }}</div><span class="muted">{{ a.date }}</span></li>
+  <li class="award{% if a.highlight %} award-hl{% endif %}">
+    <span class="award-icon">{% include icon.html name=a.icon %}</span>
+    <div class="award-text">
+      <div class="award-title">{{ a.title }}</div>
+      <div class="award-org">{{ a.org }}</div>
+    </div>
+    <span class="award-year">{{ a.year }}</span>
+  </li>
 {% endfor %}
 </ul>

@@ -6,6 +6,8 @@
 #   selected: true  -> also shown on the home page
 #   note:     optional badge (award, "Oral", ...)
 #   links:    any label -> URL pairs
+#   review_status: for type review, e.g. "Under Review" or "Revise & Resubmit"; put the journal in `venue`
+#                  -> tag reads "Under Review, <journal in italics> · year". Without it: "Working Paper · year"
 
 # ---------------- Journal publications ----------------
 - type: journal
@@ -68,37 +70,38 @@
 - type: review
   title: "Uncertainty-Aware Digital Twin for Layer-Wise Control of Laser Powder Bed Fusion"
   authors: ["X. Song", "C. Dou", "W. Sun", "J. Jin"]
-  venue: "Working paper"
+  venue: "IISE Transactions"
+  review_status: "Under Review"
   year: 2026
 
 - type: review
   title: "A Federated Learning Digital Twin Framework for EV Battery State-of-Health Prediction Using EIS-Derived Equivalent Circuit Model Features"
   authors: ["H. Liu", "X. Song", "J. Jin"]
-  venue: "Working paper"
+  venue: "Working Paper"
   year: 2026
 
 - type: review
   title: "StreamNet: A Spatio-Temporal Graph Neural Network for Downstream Dimensional Prediction in Multistage Body Assembly"
   authors: ["R. Li*", "X. Song*", "J. Jin"]
-  venue: "Working paper"
+  venue: "Working Paper"
   year: 2026
 
 - type: review
   title: "Pedestrian Protection via Integrative Safety System and Vehicle Trajectory Simulation"
   authors: ["W. Sun", "X. Song", "A. Kusari", "J. Hu", "A.A. Almutairi", "I. Farooq", "A. Kalra"]
-  venue: "Working paper"
+  venue: "Working Paper"
   year: 2026
 
 - type: review
   title: "Beyond Fitting Accuracy: Task-Aware Equivalent Circuit Model Selection for Battery Health Estimation"
   authors: ["Z. Zhang*", "X. He*", "H. Liu", "X. Song", "J. Jin"]
-  venue: "Working paper"
+  venue: "Working Paper"
   year: 2026
 
 - type: review
   title: "Agentic Evaluation of AI Agents for Data Matching: A Multi-Metric Calibration Framework"
   authors: ["S. Kulkarni", "K. Mohebbizadeh", "X. Song"]
-  venue: "Working paper"
+  venue: "Working Paper"
   year: 2026
 
 # ---------------- Preprints ----------------

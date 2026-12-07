@@ -1,0 +1,13 @@
+# Newest first. `terms` can list several semesters.
+- code: "IOE 474"
+  title: "Discrete-Event Simulation"
+  terms: "Winter 2027 (upcoming)"
+- code: "IOE 373"
+  title: "Data Analytics Tools and Techniques"
+  terms: "Fall 2026, Winter 2026"
+- code: "IOE 515"
+  title: "Stochastic Processes I"
+  terms: "Fall 2025"
+- code: "IOE 516"
+  title: "Stochastic Processes II"
+  terms: "Winter 2025"

@@ -4,10 +4,10 @@ title: Teaching
 permalink: /teaching/
 ---
 
-## Teaching Assistant
-
-- **COURSE 101: Course Name** — University of Michigan, Fall 2026
-
-## Service
-
-- Reviewer: Conference A (2026), Journal B (2025)
+<h2>Graduate Student Instructor</h2>
+<p class="lede">University of Michigan, Department of Industrial and Operations Engineering</p>
+<ul class="cv-list">
+{% for c in site.data.teaching %}
+  <li><div><span class="course-code">{{ c.code }}</span>{{ c.title }}</div><span class="muted">{{ c.terms }}</span></li>
+{% endfor %}
+</ul>
