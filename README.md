@@ -15,7 +15,7 @@ My personal academic website, built with [Jekyll](https://jekyllrb.com/) and hos
 | Teaching | `_data/teaching.yml` |
 | Profile photo | `assets/img/profile.jpg` (set by `author.avatar` in `_config.yml`) |
 | Other pictures | `assets/img/` (web-sized copies, reference as `/assets/img/name.jpg`) |
-| Full-resolution originals | `assets/img/originals/` (kept in the repo, but not published on the site) |
+| Full-resolution originals | `assets/img/originals/` (local only: ignored by git, never uploaded) |
 | CV | `assets/files/cv.pdf`, then set `author.cv` in `_config.yml` |
 | Colors and fonts | `assets/css/style.css` (the `:root` and `[data-theme="dark"]` variables) |
 

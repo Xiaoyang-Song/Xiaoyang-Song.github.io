@@ -3,8 +3,8 @@
 # ---------------------------------------------------------------
 title: Xiaoyang Song
 description: Personal academic website of Xiaoyang Song.
-url: "xysong.github.io" # e.g. https://xysong.github.io
-baseurl: "" # leave empty for a user site (username.github.io)
+url: "https://xiaoyang-song.github.io"
+baseurl: ""   # keep empty when the repo is named Xiaoyang-Song.github.io; use "/Personal-Website" if you keep the current repo name
 
 author:
   name: Xiaoyang Song

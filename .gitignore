@@ -4,3 +4,6 @@ _site/
 .jekyll-metadata
 .DS_Store
 Gemfile.lock
+
+# Full-resolution originals stay local only
+assets/img/originals/
