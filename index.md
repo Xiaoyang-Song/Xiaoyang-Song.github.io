@@ -5,7 +5,7 @@ title: About
 
 ## About Me
 
-Hi! I am a fourth-year Ph.D. candidate in [Industrial and Operations Engineering](https://ioe.engin.umich.edu/) at the University of Michigan, where I am co-advised by Prof. Wenbo Sun ([UMTRI](https://www.umtri.umich.edu/)) and Prof. Judy Jin (IOE). Before that, I received an M.S. in Data Science from Columbia University and B.S. degrees in Computer Science and Mathematics from the University of Michigan.
+Hi! I am a fourth-year Ph.D. candidate in [Industrial and Operations Engineering](https://ioe.engin.umich.edu/) at the University of Michigan, where I am co-advised by Prof. Wenbo Sun ([UMTRI](https://www.umtri.umich.edu/)) and Prof. Judy Jin (IOE).
 
 My research develops uncertainty-aware machine learning methods for reliable decision-making in engineering systems. My recent work spans Out-of-Distribution learning, in-situ process monitoring and quality control for advanced manufacturing, digital twins, and data-driven transportation safety.
 
@@ -52,3 +52,14 @@ My research develops uncertainty-aware machine learning methods for reliable dec
 </ul>
 
 <p class="more"><a href="{{ '/publications/' | relative_url }}">Full publication list &rarr;</a></p>
+
+## Education
+
+<ul class="edu">
+{% for e in site.data.education %}
+  <li>
+    <div class="edu-main"><div class="edu-degree">{{ e.degree }}</div><div class="edu-school">{{ e.school }}{% if e.gpa %}<span class="gpa">GPA {{ e.gpa }}</span>{% endif %}</div>{% if e.note %}<div class="edu-note">{{ e.note }}</div>{% endif %}</div>
+    <span class="edu-date">{{ e.date }}</span>
+  </li>
+{% endfor %}
+</ul>

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Teaching & Mentoring
+title: Teaching & Service
 permalink: /teaching/
 ---
 
@@ -46,3 +46,30 @@ permalink: /teaching/
   </li>
 {% endfor %}
 </ul>
+
+<h2>Service</h2>
+{% assign sv = site.data.service %}
+
+<h3 class="service-head">{% include icon.html name="users" %}Conference Session Chair</h3>
+<ul class="sessions">
+{% for x in sv.sessions %}
+  <li class="session">
+    <span class="session-year">{{ x.year }}</span>
+    <div>
+      <div class="project-title">{{ x.title }}</div>
+      <div class="session-meta">{{ x.role }} · <strong>{{ x.event }} {{ x.year }}</strong> · {{ x.track }}</div>
+    </div>
+  </li>
+{% endfor %}
+</ul>
+
+<div class="service-cols">
+  <div>
+    <h3 class="service-head">{% include icon.html name="file" %}Journal Reviewer</h3>
+    <ul class="service-list">{% for j in sv.reviewer %}<li><em>{{ j }}</em></li>{% endfor %}</ul>
+  </div>
+  <div>
+    <h3 class="service-head">{% include icon.html name="star" %}Professional Memberships</h3>
+    <ul class="service-list">{% for m in sv.memberships %}<li>{{ m }}</li>{% endfor %}</ul>
+  </div>
+</div>

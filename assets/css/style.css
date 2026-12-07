@@ -184,6 +184,30 @@ main { max-width: 720px; }
 }
 .interest-panel li strong { font-weight: 600; }
 
+/* ---------- Education (home) ---------- */
+.edu { list-style: none; padding: 0; margin: 0; }
+.edu li {
+  position: relative; display: flex; justify-content: space-between; align-items: baseline; gap: 20px;
+  padding: .55rem 0 .55rem 22px;
+}
+.edu li::before {
+  content: ""; position: absolute; left: 3px; top: 1.05rem; width: 9px; height: 9px; border-radius: 50%;
+  background: var(--bg); border: 2px solid var(--heading);
+}
+.edu li:not(:last-child)::after {
+  content: ""; position: absolute; left: 7px; top: 1.75rem; bottom: -.55rem; width: 2px; background: var(--border);
+}
+.edu li:first-child::before { background: var(--heading); }
+.edu-degree { font-weight: 600; font-size: .97rem; }
+.edu-school { font-size: .9rem; color: var(--muted); }
+.gpa {
+  display: inline-block; margin-left: 10px; padding: 3px 8px; border-radius: 999px; vertical-align: 1px;
+  font-size: .74rem; font-weight: 700; line-height: 1.2; font-variant-numeric: tabular-nums;
+  background: var(--badge-bg); color: var(--badge-text);
+}
+.edu-note { font-size: .84rem; color: var(--faint); font-style: italic; margin-top: 1px; }
+.edu-date { flex: none; font-size: .86rem; color: var(--faint); font-weight: 500; white-space: nowrap; font-variant-numeric: tabular-nums; }
+
 /* ---------- Industry callout (home) ---------- */
 .venture {
   margin: 1.5rem 0 0; padding: 14px 18px; border-radius: 10px;
@@ -383,6 +407,35 @@ main { max-width: 720px; }
 .term-upcoming { background: transparent; color: var(--badge-text); border: 1px dashed color-mix(in srgb, var(--maize) 70%, var(--border)); }
 
 /* =================================================================
+   Service
+   ================================================================= */
+.service-head { display: flex; align-items: center; gap: 8px; font-size: 1.02rem; margin: 1.6rem 0 .8rem; }
+.service-head .icon { width: 17px; height: 17px; color: var(--heading); }
+main h2 + .service-head { margin-top: 0; }
+.sessions { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.session {
+  display: flex; gap: 16px; align-items: flex-start; padding: 12px 16px;
+  border: 1px solid var(--border); border-radius: 10px; background: var(--bg);
+}
+.session-year {
+  flex: none; font-size: .78rem; font-weight: 700; line-height: 1; padding: 6px 9px; border-radius: 6px; margin-top: 2px;
+  background: color-mix(in srgb, var(--st-published) 10%, var(--bg)); color: var(--heading);
+  font-variant-numeric: tabular-nums;
+}
+.session-meta { font-size: .86rem; color: var(--muted); margin-top: .25rem; line-height: 1.5; }
+.session-meta strong { color: var(--text); font-weight: 600; }
+.service-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 28px; }
+.service-list { list-style: none; padding: 0; margin: 0; }
+.service-list li {
+  position: relative; padding: 6px 0 6px 14px; font-size: .93rem; line-height: 1.5;
+  border-bottom: 1px solid var(--border);
+}
+.service-list li:last-child { border-bottom: 0; }
+.service-list li::before {
+  content: ""; position: absolute; left: 0; top: 1.05em; width: 5px; height: 5px; border-radius: 50%; background: var(--maize);
+}
+
+/* =================================================================
    Footer
    ================================================================= */
 .footer { border-top: 1px solid var(--border); background: var(--bg-soft); color: var(--faint); font-size: .85rem; }
@@ -417,6 +470,8 @@ main { max-width: 720px; }
   .legend-note { margin-left: 0; }
   .awards { grid-template-columns: 1fr; }
   .interests-grid { grid-template-columns: 1fr; }
+  .service-cols { grid-template-columns: 1fr; }
+  .edu li { flex-direction: column; gap: 2px; }
   .course { align-items: flex-start; gap: 14px; }
   .course-tile { width: 56px; height: 56px; }
   .course-number { font-size: 1.25rem; }

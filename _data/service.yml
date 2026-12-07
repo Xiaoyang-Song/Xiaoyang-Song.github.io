@@ -1,0 +1,23 @@
+# Conference session chairing (newest first)
+sessions:
+  - year: 2026
+    title: "AI-Driven Online Decision-Making for Smart Manufacturing"
+    role: "Session Co-Chair"
+    event: "INFORMS Annual Meeting"
+    track: "Quality, Statistics, and Reliability (QSR) Section"
+  - year: 2025
+    title: "Machine Learning and Artificial Intelligence for Advanced Manufacturing"
+    role: "Session Co-Chair"
+    event: "INFORMS Annual Meeting"
+    track: "Quality, Statistics, and Reliability (QSR) Section"
+
+# Journals you review for (shown in italics)
+reviewer:
+  - "IISE Transactions"
+  - "Information Processing & Management"
+
+# Professional memberships
+memberships:
+  - "Institute of Industrial and Systems Engineers (IISE)"
+  - "Institute for Operations Research and the Management Sciences (INFORMS)"
+  - "INFORMS Student Chapter, University of Michigan"
