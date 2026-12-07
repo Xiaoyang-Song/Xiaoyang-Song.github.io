@@ -3,8 +3,8 @@
 # ---------------------------------------------------------------
 title: Xiaoyang Song
 description: Personal academic website of Xiaoyang Song.
-url: ""          # e.g. https://xysong.github.io
-baseurl: ""      # leave empty for a user site (username.github.io)
+url: "xysong.github.io" # e.g. https://xysong.github.io
+baseurl: "" # leave empty for a user site (username.github.io)
 
 author:
   name: Xiaoyang Song
@@ -14,15 +14,15 @@ author:
   affiliation: University of Michigan
   department: Industrial and Operations Engineering
   avatar: /assets/img/profile.jpg
-  email: xysong@umich.edu            # academic contact
+  email: xysong@umich.edu # academic contact
   personal_email: xysong25@gmail.com # personal contact
-  cv: ""   # when ready: put the PDF at assets/files/cv.pdf, set this to /assets/files/cv.pdf, and re-add CV to nav
+  cv: "" # when ready: put the PDF at assets/files/cv.pdf, set this to /assets/files/cv.pdf, and re-add CV to nav
   # Leave any link blank ("") to hide it.
   google_scholar: "https://scholar.google.com/citations?user=qu1kldYAAAAJ&hl=en"
   github: https://github.com/Xiaoyang-Song
-  linkedin: ""         # https://www.linkedin.com/in/...
-  twitter: ""          # https://x.com/...
-  orcid: ""            # https://orcid.org/...
+  linkedin: "" # https://www.linkedin.com/in/...
+  twitter: "" # https://x.com/...
+  orcid: "" # https://orcid.org/...
 
 # Navigation (top bar). Order matters.
 nav:
