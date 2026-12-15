@@ -331,7 +331,7 @@ main { max-width: 720px; }
 .pubs { list-style: none; padding: 0; margin: 0; }
 .pub {
   --status: var(--st-published);
-  display: flex; gap: 12px; margin: 0 0 .35rem; padding: 8px 14px;
+  display: flex; gap: 12px; margin: 0 0 .25rem; padding: 6px 12px;
   border-left: 4px solid var(--status); border-radius: 0 10px 10px 0;
   transition: background-color .15s ease;
 }
@@ -375,10 +375,10 @@ main { max-width: 720px; }
   font-size: .78rem; font-weight: 600; color: var(--faint); font-variant-numeric: tabular-nums;
 }
 .pub-body { min-width: 0; }
-.pub-title { font-weight: 600; line-height: 1.4; margin-bottom: .1rem; }
+.pub-title { font-weight: 600; line-height: 1.35; margin-bottom: .05rem; }
 .pub-title a { color: var(--text); }
 .pub-title a:hover { color: var(--link); }
-.pub-authors, .pub-venue { font-size: .9rem; color: var(--muted); line-height: 1.45; }
+.pub-authors, .pub-venue { font-size: .89rem; color: var(--muted); line-height: 1.4; }
 .pub-authors sup { font-size: .8em; font-weight: 800; color: var(--heading); margin-left: 1px; }
 .me { color: var(--text); font-weight: 600; text-decoration: underline; text-decoration-color: var(--maize); text-decoration-thickness: 2px; text-underline-offset: 3px; }
 .pub-venue em, .chip-detail em, .service-list em { font-family: var(--serif); font-style: italic; font-size: 1.04em; color: var(--text); }
@@ -400,7 +400,9 @@ main { max-width: 720px; }
   border-radius: 4px; font-variant-numeric: tabular-nums;
   color: var(--muted); background: var(--bg-soft); border-color: var(--border);
 }
-.pub-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin-top: .35rem; }
+.pub-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin-top: .25rem; }
+.pub-meta .pub-venue { margin-right: 6px; }
+.pub-award { margin-top: .3rem; }
 
 .chip {
   font-size: .76rem; font-weight: 500; line-height: 1; padding: 6px 10px; border-radius: 999px;
