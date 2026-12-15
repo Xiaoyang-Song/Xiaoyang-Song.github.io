@@ -11,8 +11,7 @@ permalink: /talks/
     <div class="tl-date">{{ t.date }}</div>
     <div class="tl-body">
       <div class="talk-title">{{ t.title }}</div>
-      <div class="talk-meta">{{ t.role }} · <em>{{ t.event }}</em></div>
-      <div class="talk-loc">{% include icon.html name="pin" %}{{ t.location }}</div>
+      <div class="talk-meta">{{ t.role }} · <em>{{ t.event }}</em>{% if t.location %}<span class="talk-loc">{% include icon.html name="pin" %}{{ t.location }}</span>{% endif %}</div>
       {% if t.note %}<div class="pub-meta">{% include badge.html text=t.note %}</div>{% endif %}
     </div>
   </li>

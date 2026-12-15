@@ -29,8 +29,8 @@ permalink: /teaching/
 </ul>
 
 <h2>Mentoring</h2>
-<p class="lede">Mentored ten undergraduate and master’s students across five academic and industry research projects.</p>
-<ul class="courses">
+<p class="lede">Mentored ten undergraduate and master’s students across five academic and industry research projects. I guide students through the full research process, from formulating problems to developing methods and communicating results.</p>
+<ul class="courses" data-collapse="3" data-label="mentoring" data-more="Full mentoring list" data-less="Show less">
 {% for m in site.data.mentoring %}
   <li class="course mentor-card">
     <div class="course-tile mentor-tile{% if m.logo %} logo-tile{% endif %}{% if m.logo_fill %} logo-fill{% endif %}">{% if m.logo %}<img src="{{ m.logo | relative_url }}" alt="{{ m.program }} logo" width="44" height="44"{% if m.logo_credit %} title="{{ m.logo_credit }}"{% endif %}>{% else %}{% include icon.html name=m.icon %}{% endif %}</div>
@@ -59,8 +59,7 @@ permalink: /teaching/
     <span class="session-year">{{ x.year }}</span>
     <div>
       <div class="project-title">{{ x.title }}</div>
-      <div class="session-meta">{{ x.role }} · <strong>{{ x.event }} {{ x.year }}</strong> · {{ x.track }}</div>
-      {% if x.location %}<div class="talk-loc">{% include icon.html name="pin" %}{{ x.location }}</div>{% endif %}
+      <div class="session-meta news-text"><span class="session-role">{{ x.role }}</span><strong>{{ x.event }} {{ x.year }}</strong> · {{ x.track }}{% if x.location %}<span class="news-place">{% include icon.html name="pin" %}{{ x.location }}</span>{% endif %}</div>
     </div>
   </li>
 {% endfor %}

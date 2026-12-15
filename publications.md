@@ -39,5 +39,5 @@ permalink: /publications/
 <ol class="pubs">{% for pub in review %}{% capture label %}M{{ forloop.index }}{% endcapture %}{% include publication.html pub=pub label=label %}{% endfor %}</ol>
 
 <h2>Additional Research Publications &amp; Manuscripts</h2>
-<p class="lede">Complementary research beyond my primary research agenda, focusing on the evaluation and inference of large language models.</p>
+<p class="lede">Complementary research beyond my primary research agenda, focusing on the evaluation and inference of Large Language Models (LLMs).</p>
 <ol class="pubs">{% for pub in additional %}{% capture label %}A{{ forloop.index }}{% endcapture %}{% include publication.html pub=pub label=label %}{% endfor %}</ol>

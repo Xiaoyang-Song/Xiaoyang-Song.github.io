@@ -54,7 +54,7 @@ My research focuses on trustworthy machine learning and artificial intelligence 
 
 <ul class="news" data-collapse="{{ site.news_limit }}" data-label="news">
 {% for item in site.data.news %}
-  <li><span class="news-date">{{ item.date }}</span> <span>{{ item.text | markdownify | remove: '<p>' | remove: '</p>' }}{% if item.place %} <span class="news-place">{% include icon.html name="pin" %}{{ item.place }}</span>{% endif %}</span></li>
+  <li><span class="news-date">{{ item.date }}</span> <span class="news-text">{{ item.text | markdownify | remove: '<p>' | remove: '</p>' }}{% if item.place %}<span class="news-place">{% include icon.html name="pin" %}{{ item.place }}</span>{% endif %}</span></li>
 {% endfor %}
 </ul>
 

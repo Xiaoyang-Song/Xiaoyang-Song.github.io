@@ -1,4 +1,4 @@
-# Newest first. `text` supports inline Markdown (links, bold, ...).
+# Newest first. `text` supports inline Markdown. Style: events in **bold**, paper titles in *italics*.
 #   place: optional city, shown after the text in its own style
 - date: Nov 2026
   text: "Invited poster at the **General Motors R&D Spotlight Event 2026**: *StreamNet: A Spatio-Temporal Graph Neural Network for Downstream Dimensional Prediction in Multistage Body Assembly*."
