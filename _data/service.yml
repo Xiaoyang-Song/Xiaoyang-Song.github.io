@@ -5,15 +5,18 @@ sessions:
     role: "Session Co-Chair"
     event: "INFORMS Annual Meeting"
     track: "Quality, Statistics, and Reliability (QSR) Section"
+    location: "Seattle, WA"
   - year: 2025
     title: "Machine Learning and Artificial Intelligence for Advanced Manufacturing"
     role: "Session Co-Chair"
     event: "INFORMS Annual Meeting"
     track: "Quality, Statistics, and Reliability (QSR) Section"
+    location: "Atlanta, GA"
 
 # Journals you review for (shown in italics)
 reviewer:
   - "IISE Transactions"
+  - "Journal of Manufacturing Processes"
   - "Information Processing & Management"
 
 # Professional memberships

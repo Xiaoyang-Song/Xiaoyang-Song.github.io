@@ -11,7 +11,7 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&display=swap">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <link rel="icon" href="{{ site.author.avatar | relative_url }}">
 </head>
@@ -48,6 +48,38 @@
     </div>
   </footer>
 
+  <script>
+    /* Collapsible lists: show the first N items, with a button to show the rest */
+    document.querySelectorAll("[data-collapse]").forEach(function (list) {
+      var n = parseInt(list.getAttribute("data-collapse"), 10);
+      var items = Array.prototype.slice.call(list.children);
+      if (items.length <= n) return;
+      var extra = items.slice(n);
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "show-more";
+      var label = list.getAttribute("data-label") || "items";
+      function set(open) {
+        extra.forEach(function (li) { li.hidden = !open; });
+        list.classList.toggle("is-collapsed", !open);
+        btn.setAttribute("aria-expanded", open);
+        btn.innerHTML = open ? "Hide previous " + label + " <span aria-hidden=\"true\">&uarr;</span>"
+                             : "Previous " + label + " <span aria-hidden=\"true\">&darr;</span>";
+      }
+      btn.addEventListener("click", function () { set(btn.getAttribute("aria-expanded") !== "true"); });
+      set(false);
+      list.insertAdjacentElement("afterend", btn);
+    });
+  </script>
+  <script>
+    /* Rebuild email links (stored reversed in the HTML to deter scrapers) */
+    document.querySelectorAll(".js-email").forEach(function (el) {
+      var addr = el.getAttribute("data-e").split("").reverse().join("");
+      el.href = "mailto:" + addr;
+      el.title = addr;
+      el.removeAttribute("data-e");
+    });
+  </script>
   <script>
     document.getElementById("theme-toggle").addEventListener("click", function () {
       var root = document.documentElement;

@@ -5,14 +5,16 @@
     <h2 class="profile-name">{{ a.name }}</h2>
     <p class="profile-role">{{ a.position }}</p>
     <p class="profile-affil">{{ a.department }}<br>{{ a.affiliation }}</p>
+    {% if a.location %}<p class="profile-loc">{% include icon.html name="pin" %}{{ a.location }}</p>{% endif %}
   </div>
   <ul class="profile-links">
-    {% if a.email %}<li><a href="mailto:{{ a.email }}" title="{{ a.email }}">{% include icon.html name="mail" %}<span>Academic Email</span></a></li>{% endif %}
-    {% if a.personal_email %}<li><a href="mailto:{{ a.personal_email }}" title="{{ a.personal_email }}">{% include icon.html name="home" %}<span>Personal Email</span></a></li>{% endif %}
+    {% comment %}Emails are written into the page reversed and rebuilt by a script, so spam bots that scan the HTML don't see them.{% endcomment %}
+    {% if a.email %}{% assign e = a.email | split: "" | reverse | join: "" %}<li><a href="#" class="js-email email-academic" data-e="{{ e }}">{% include icon.html name="mail" %}<span>Academic Email</span></a></li>{% endif %}
+    {% if a.personal_email %}{% assign e = a.personal_email | split: "" | reverse | join: "" %}<li><a href="#" class="js-email email-personal" data-e="{{ e }}">{% include icon.html name="home" %}<span>Personal Email</span></a></li>{% endif %}
     {% if a.cv and a.cv != "" %}<li><a href="{{ a.cv | relative_url }}">{% include icon.html name="file" %}<span>CV</span></a></li>{% endif %}
     {% if a.google_scholar != "" %}<li><a href="{{ a.google_scholar }}">{% include icon.html name="scholar" %}<span>Google Scholar</span></a></li>{% endif %}
     {% if a.github != "" %}<li><a href="{{ a.github }}">{% include icon.html name="github" %}<span>GitHub</span></a></li>{% endif %}
-    {% if a.linkedin != "" %}<li><a href="{{ a.linkedin }}">{% include icon.html name="link" %}<span>LinkedIn</span></a></li>{% endif %}
+    {% if a.linkedin != "" %}<li><a href="{{ a.linkedin }}">{% include icon.html name="linkedin" %}<span>LinkedIn</span></a></li>{% endif %}
     {% if a.twitter != "" %}<li><a href="{{ a.twitter }}">{% include icon.html name="link" %}<span>X / Twitter</span></a></li>{% endif %}
     {% if a.orcid != "" %}<li><a href="{{ a.orcid }}">{% include icon.html name="link" %}<span>ORCID</span></a></li>{% endif %}
   </ul>

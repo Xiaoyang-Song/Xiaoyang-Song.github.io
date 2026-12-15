@@ -12,6 +12,7 @@ author:
   short_name: X. Song
   position: 4th-year Ph.D. Candidate
   affiliation: University of Michigan
+  location: Ann Arbor, MI
   department: Industrial and Operations Engineering
   avatar: /assets/img/profile.jpg
   email: xysong@umich.edu # academic contact
@@ -20,7 +21,7 @@ author:
   # Leave any link blank ("") to hide it.
   google_scholar: "https://scholar.google.com/citations?user=qu1kldYAAAAJ&hl=en"
   github: https://github.com/Xiaoyang-Song
-  linkedin: "" # https://www.linkedin.com/in/...
+  linkedin: "https://www.linkedin.com/in/xiaoyangsong/" # https://www.linkedin.com/in/...
   twitter: "" # https://x.com/...
   orcid: "" # https://orcid.org/...
 
@@ -35,8 +36,8 @@ nav:
   - title: Teaching & Service
     url: /teaching/
 
-# Number of news items shown on the home page
-news_limit: 4
+# Number of news items shown on the home page before "Show all"
+news_limit: 5
 
 markdown: kramdown
 permalink: pretty

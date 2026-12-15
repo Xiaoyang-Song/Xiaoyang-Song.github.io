@@ -1,13 +1,18 @@
 # Each paper is one entry. Order within each `type` = display order.
-#   type:     journal | conference | review | preprint   (sections on the Publications page)
-#             review = under review / working papers
+#   type:     journal | conference | review | preprint   (sets the colored status bar)
+#             review = submitted / in-progress manuscripts
+#   group:    additional -> listed under "Additional Research Publications & Manuscripts" instead
 #   authors:  "X. Song" is bolded automatically (matches author.short_name in _config.yml).
 #             Add * after a name for equal contribution; a footnote is added automatically.
 #   selected: true  -> also shown on the home page
 #   note:     optional badge (award, "Oral", ...)
 #   links:    any label -> URL pairs
-#   review_status: for type review, e.g. "Under Review" or "Revise & Resubmit"; put the journal in `venue`
-#                  -> tag reads "Under Review, <journal in italics> · year". Without it: "Working Paper · year"
+#             Add † after a name for corresponding author.
+#   For type review, the status tag is chosen in this order:
+#     review_status + venue -> "Under Review, <journal in italics> · year"   (gold bar)
+#     target                -> "Manuscript completed" + "Intended for <journal>"
+#                              add `stage: prep` to show "In preparation" with the target journal
+#     venue                 -> free text, e.g. "Manuscript in preparation · year"
 
 # ---------------- Journal publications ----------------
 - type: journal
@@ -48,6 +53,7 @@
   title: "Pedestrian Injury Case Reconstruction through Data Fusion and Machine Learning"
   authors: ["X. Song", "W. Sun", "J. Hu", "C. Flannagan", "J. Karlow", "P. Bowman", "I. Farooq", "A. Kalra"]
   venue: "STAPP Car Crash Journal"
+  details: "69(2), 181–191"
   year: 2025
   url: "https://pubmed.ncbi.nlm.nih.gov/41428893/"
   note: "3rd Place, 2025 STAPP Best Student Paper Competition"
@@ -55,8 +61,48 @@
   links:
     PubMed: "https://pubmed.ncbi.nlm.nih.gov/41428893/"
 
-# ---------------- Conference & workshop papers ----------------
+# ---------------- Research manuscripts ----------------
+- type: review
+  title: "Uncertainty-Aware Digital Twin for Layer-Wise Control of Laser Powder Bed Fusion"
+  authors: ["X. Song", "C. Dou", "W. Sun", "J. Jin"]
+  target: "IISE Transactions"
+  year: 2026
+
+- type: review
+  title: "StreamNet: A Spatio-Temporal Graph Neural Network for Downstream Dimensional Prediction in Multistage Body Assembly"
+  authors: ["X. Song*", "R. Li*", "J. Jin"]
+  target: "IISE Transactions"
+  year: 2026
+
+- type: review
+  title: "A Federated Learning Digital Twin Framework for EV Battery State-of-Health Prediction Using EIS-Derived Equivalent Circuit Model Features"
+  authors: ["H. Liu", "X. Song", "J. Jin"]
+  target: "Nature Machine Intelligence"
+  stage: prep
+  year: 2026
+
+- type: review
+  title: "From Attribution to Action: Reinforcement Learning with Triple-Reference Integrated Gradients for Cost-Efficient Adjustment"
+  authors: ["X. Song", "R. Li", "J. Jin"]
+  venue: "Manuscript in preparation"
+  year: 2027
+
+- type: review
+  title: "Pedestrian Protection via Integrative Safety System and Vehicle Trajectory Simulation"
+  authors: ["X. Song", "W. Sun", "A. Kusari", "J. Hu", "A.A. Almutairi", "I. Farooq", "A. Kalra"]
+  venue: "Manuscript in preparation"
+  year: 2027
+
+# ---------------- Additional research (group: additional) ----------------
+# LLM evaluation and inference work; shown in its own section, in this order.
+- type: review
+  title: "Beyond Fitting Accuracy: Task-Aware Equivalent Circuit Model Selection for Battery Health Estimation"
+  authors: ["X. Song", "H. Liu", "Z. Zhang", "X. He", "J. Jin"]
+  venue: "Manuscript in preparation"
+  year: 2027
+
 - type: conference
+  group: additional
   title: "Self-Assessment Tests are Unreliable Measures of LLM Personality"
   authors: ["A. Gupta*", "X. Song*", "G. Anumanchipalli"]
   venue: "Proceedings of the 7th BlackboxNLP Workshop at EMNLP"
@@ -66,59 +112,29 @@
   links:
     Paper: "https://aclanthology.org/2024.blackboxnlp-1.20/"
 
-# ---------------- Under review & working papers ----------------
-- type: review
-  title: "Uncertainty-Aware Digital Twin for Layer-Wise Control of Laser Powder Bed Fusion"
-  authors: ["X. Song", "C. Dou", "W. Sun", "J. Jin"]
-  venue: "IISE Transactions"
-  review_status: "Under Review"
-  year: 2026
-
-- type: review
-  title: "A Federated Learning Digital Twin Framework for EV Battery State-of-Health Prediction Using EIS-Derived Equivalent Circuit Model Features"
-  authors: ["H. Liu", "X. Song", "J. Jin"]
-  venue: "Working Paper"
-  year: 2026
-
-- type: review
-  title: "StreamNet: A Spatio-Temporal Graph Neural Network for Downstream Dimensional Prediction in Multistage Body Assembly"
-  authors: ["R. Li*", "X. Song*", "J. Jin"]
-  venue: "Working Paper"
-  year: 2026
-
-- type: review
-  title: "Pedestrian Protection via Integrative Safety System and Vehicle Trajectory Simulation"
-  authors: ["W. Sun", "X. Song", "A. Kusari", "J. Hu", "A.A. Almutairi", "I. Farooq", "A. Kalra"]
-  venue: "Working Paper"
-  year: 2026
-
-- type: review
-  title: "Beyond Fitting Accuracy: Task-Aware Equivalent Circuit Model Selection for Battery Health Estimation"
-  authors: ["Z. Zhang*", "X. He*", "H. Liu", "X. Song", "J. Jin"]
-  venue: "Working Paper"
-  year: 2026
-
-- type: review
-  title: "Agentic Evaluation of AI Agents for Data Matching: A Multi-Metric Calibration Framework"
-  authors: ["S. Kulkarni", "K. Mohebbizadeh", "X. Song"]
-  venue: "Working Paper"
-  year: 2026
-
-# ---------------- Preprints ----------------
 - type: preprint
-  title: "Identifying Multiple Personalities in Large Language Models with External Evaluation"
-  authors: ["X. Song", "Y. Adachi", "J. Feng", "M. Lin", "L. Yu", "F. Li", "A. Gupta", "G. Anumanchipalli", "S. Kaur"]
-  venue: "Preprint"
-  year: 2024
-  url: "https://arxiv.org/abs/2402.14805"
-  links:
-    arXiv: "https://arxiv.org/abs/2402.14805"
-
-- type: preprint
+  group: additional
   title: "Have Large Language Models Developed a Personality?: Applicability of Self-Assessment Tests in Measuring Personality in LLMs"
   authors: ["X. Song", "A. Gupta", "K. Mohebbizadeh", "S. Hu", "A. Singh"]
   venue: "Preprint"
   year: 2023
   url: "https://arxiv.org/abs/2305.14693"
   links:
-    arXiv: "https://arxiv.org/abs/2305.14693"
+    "arXiv Preprint": "https://arxiv.org/abs/2305.14693"
+
+- type: preprint
+  group: additional
+  title: "Identifying Multiple Personalities in Large Language Models with External Evaluation"
+  authors: ["X. Song", "Y. Adachi", "J. Feng", "M. Lin", "L. Yu", "F. Li", "A. Gupta", "G. Anumanchipalli", "S. Kaur"]
+  venue: "Preprint"
+  year: 2024
+  url: "https://arxiv.org/abs/2402.14805"
+  links:
+    "arXiv Preprint": "https://arxiv.org/abs/2402.14805"
+
+- type: review
+  group: additional
+  title: "Agentic Evaluation of AI Agents for Data Matching: A Multi-Metric Calibration Framework"
+  authors: ["S. Kulkarni", "K. Mohebbizadeh", "X. Song†"]
+  venue: "Manuscript in preparation"
+  year: 2026

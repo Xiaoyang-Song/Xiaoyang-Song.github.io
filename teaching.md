@@ -19,8 +19,8 @@ permalink: /teaching/
     <div class="course-body">
       <div class="course-title">{{ c.title }}</div>
       <div class="course-meta">
-        <span class="level-tag">{{ c.level }}</span>
-        {% if c.students %}<span class="students">{% include icon.html name="users" %}{{ c.students }} students</span>{% endif %}
+        <span class="level-tag level-{{ c.level | downcase }}">{{ c.level }}</span>
+        {% if c.students %}<span class="students">{% include icon.html name="users" %}<b>{{ c.students }}</b> students</span>{% endif %}
         {% for t in c.terms %}{% if c.upcoming contains t %}<span class="term term-upcoming">{{ t }} · Upcoming</span>{% else %}<span class="term">{{ t }}</span>{% endif %}{% endfor %}
       </div>
     </div>
@@ -29,19 +29,21 @@ permalink: /teaching/
 </ul>
 
 <h2>Mentoring</h2>
+<p class="lede">Mentored ten undergraduate and master’s students across five academic and industry research projects.</p>
 <ul class="courses">
 {% for m in site.data.mentoring %}
   <li class="course mentor-card">
-    <div class="course-tile mentor-tile{% if m.logo %} logo-tile{% endif %}{% if m.logo_fill %} logo-fill{% endif %}">{% if m.logo %}<img src="{{ m.logo | relative_url }}" alt="{{ m.org }} logo" width="48" height="48"{% if m.logo_credit %} title="{{ m.logo_credit }}"{% endif %}>{% else %}{% include icon.html name=m.icon %}{% endif %}</div>
+    <div class="course-tile mentor-tile{% if m.logo %} logo-tile{% endif %}{% if m.logo_fill %} logo-fill{% endif %}">{% if m.logo %}<img src="{{ m.logo | relative_url }}" alt="{{ m.program }} logo" width="44" height="44"{% if m.logo_credit %} title="{{ m.logo_credit }}"{% endif %}>{% else %}{% include icon.html name=m.icon %}{% endif %}</div>
     <div class="course-body">
-      <div class="course-title">{{ m.role }}{% if m.url %}, <a href="{{ m.url }}">{{ m.program }}</a>{% else %}, {{ m.program }}{% endif %}</div>
-      <div class="course-meta">
-        <span class="level-tag">{{ m.org }}</span>
-        {% if m.date %}<span class="term">{{ m.date }}</span>{% endif %}
+      <div class="mentor-top">
+        <div class="course-title">{{ m.role }}{% if m.url %}, <a href="{{ m.url }}">{{ m.program }}</a>{% else %}, {{ m.program }}{% endif %}</div>
+        {% if m.date %}<span class="mentor-date">{{ m.date }}</span>{% endif %}
       </div>
-      {% if m.project %}<div class="mentor-project"><span class="project-label">Project</span><span class="project-title">{{ m.project }}</span></div>{% endif %}
-      {% if m.mentees %}<div class="mentees">{% for st in m.mentees %}<span class="mentee"><strong>{{ st.name }}</strong>{% if st.info %} <span class="muted">({{ st.info }})</span>{% endif %}</span>{% endfor %}</div>{% endif %}
-      {% if m.details %}<div class="mentor-details">{{ m.details | markdownify | remove: "<p>" | remove: "</p>" }}</div>{% endif %}
+      {% if m.org or m.details %}<div class="mentor-sub">{% if m.org %}<span class="level-tag">{{ m.org }}</span>{% endif %}{% if m.details %}<span class="mentor-details">{{ m.details | markdownify | remove: "<p>" | remove: "</p>" }}</span>{% endif %}</div>{% endif %}
+      <dl class="mentor-rows">
+        {% if m.project %}<dt>Project</dt><dd class="project-title">{{ m.project }}</dd>{% endif %}
+        {% if m.mentees %}<dt>{% if m.mentees.size > 1 %}Mentees{% else %}Mentee{% endif %}</dt><dd class="mentees">{% for st in m.mentees %}<span class="mentee"><strong>{{ st.name }}</strong>{% if st.info %} <span class="muted">({{ st.info }})</span>{% endif %}</span>{% endfor %}</dd>{% endif %}
+      </dl>
     </div>
   </li>
 {% endfor %}
@@ -50,7 +52,7 @@ permalink: /teaching/
 <h2>Service</h2>
 {% assign sv = site.data.service %}
 
-<h3 class="service-head">{% include icon.html name="users" %}Conference Session Chair</h3>
+<h3 class="service-head">{% include icon.html name="users" %}Conference Service</h3>
 <ul class="sessions">
 {% for x in sv.sessions %}
   <li class="session">
@@ -58,6 +60,7 @@ permalink: /teaching/
     <div>
       <div class="project-title">{{ x.title }}</div>
       <div class="session-meta">{{ x.role }} · <strong>{{ x.event }} {{ x.year }}</strong> · {{ x.track }}</div>
+      {% if x.location %}<div class="talk-loc">{% include icon.html name="pin" %}{{ x.location }}</div>{% endif %}
     </div>
   </li>
 {% endfor %}
@@ -65,11 +68,11 @@ permalink: /teaching/
 
 <div class="service-cols">
   <div>
-    <h3 class="service-head">{% include icon.html name="file" %}Journal Reviewer</h3>
+    <h3 class="service-head">{% include icon.html name="file" %}Journal Peer Review</h3>
     <ul class="service-list">{% for j in sv.reviewer %}<li><em>{{ j }}</em></li>{% endfor %}</ul>
   </div>
   <div>
-    <h3 class="service-head">{% include icon.html name="star" %}Professional Memberships</h3>
+    <h3 class="service-head">{% include icon.html name="star" %}Professional Affiliations</h3>
     <ul class="service-list">{% for m in sv.memberships %}<li>{{ m }}</li>{% endfor %}</ul>
   </div>
 </div>

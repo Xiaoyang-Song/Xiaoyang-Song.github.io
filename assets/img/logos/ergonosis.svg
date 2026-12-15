@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <!-- Tile in the style of ergonosis.tech: dark navy, faint grid, blue glow, "E" mark -->
+  <defs>
+    <pattern id="g" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M12 0H0V12" fill="none" stroke="rgba(148,163,184,0.16)" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="rgba(37,99,255,0.55)"/>
+      <stop offset="100%" stop-color="rgba(37,99,255,0)"/>
+    </radialGradient>
+  </defs>
+  <rect width="96" height="96" fill="#07111F"/>
+  <rect width="96" height="96" fill="url(#g)"/>
+  <rect width="96" height="96" fill="url(#glow)"/>
+  <g fill="#FFFFFF">
+    <rect x="31" y="26" width="9" height="44" rx="1"/>
+    <rect x="31" y="26" width="34" height="9" rx="1"/>
+    <rect x="31" y="61" width="34" height="9" rx="1"/>
+  </g>
+  <rect x="31" y="43.5" width="27" height="9" rx="1" fill="#38BDF8"/>
+</svg>

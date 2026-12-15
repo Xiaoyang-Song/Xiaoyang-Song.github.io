@@ -5,7 +5,7 @@ permalink: /talks/
 ---
 
 <h2>Talks</h2>
-<ol class="timeline">
+<ol class="timeline" data-collapse="4" data-label="talks">
 {% for t in site.data.talks %}
   <li>
     <div class="tl-date">{{ t.date }}</div>
@@ -20,7 +20,7 @@ permalink: /talks/
 </ol>
 
 <h2>Awards &amp; Honors</h2>
-<ul class="awards">
+<ul class="awards" data-collapse="4" data-label="awards">
 {% for a in site.data.awards %}
   <li class="award{% if a.highlight %} award-hl{% endif %}">
     <span class="award-icon">{% include icon.html name=a.icon %}</span>

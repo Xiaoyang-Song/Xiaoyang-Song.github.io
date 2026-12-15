@@ -2,11 +2,13 @@
 #   logo:     optional image in assets/img/logos/ (shown instead of the icon)
 #   logo_fill: true -> logo fills the whole tile (for logos with their own background)
 #   logo_credit: optional attribution shown on hover (needed for CC-licensed images)
+#   org:      optional; shown as a tag
 #   icon:     flask | briefcase | users | star | ... (fallback when no logo)
 #   date:     optional, e.g. "2025 – present"
 #   project:  optional project title (shown in italics)
 #   mentees:  optional list of {name, info}
 #   details:  optional one-line description (Markdown allowed, e.g. **bold**)
+# Order follows the CV.
 - role: "Research Mentor"
   icon: flask
   logo: /assets/img/logos/umich-urop.png
@@ -15,21 +17,62 @@
   org: "University of Michigan"
   url: "https://lsa.umich.edu/urop"
   date: "Sep 2026 – present"
-  project: "Robust Multimodal Machine Learning with Feature Decomposition with Applications in Manufacturing"
+  project: "Robust Multimodal Learning via Feature Decomposition for Manufacturing Applications"
   mentees:
     - name: "Ke Zhong"
       info: "Senior, Information Science"
     - name: "Jason Zhang"
       info: "Sophomore, Computer Science"
-- role: "Co-op Supervisor"
+- role: "Co-op Research Supervisor"
   icon: briefcase
-  logo: /assets/img/logos/northeastern-seal.png
-  logo_credit: "Northeastern University seal, via Wikimedia Commons (CC BY-SA 4.0)"
-  program: "Northeastern University Cooperative Education Program"
-  org: "Northeastern University"
-  details: "Industry co-op project with **Ergonosis Inc.**"
+  logo: /assets/img/logos/ergonosis.svg
+  logo_fill: true
+  program: "Cooperative Education Program"
+  org: "Industry Co-op · Remote"
+  details: "Northeastern University, in collaboration with <a class=\"venture-name\" href=\"https://ergonosis.tech/\">Ergonosis Inc.</a>"
   date: "Aug 2026 – present"
-  project: "Permission-Aware Unification of Multi-Source Multimodal Data with LLM Agents"
+  project: "Permission-Aware Unification of Multi-Source Multimodal Data via LLM Agents"
   mentees:
     - name: "Tingyu Zhang"
-      info: "M.S. student, Computer Science"
+      info: "M.S., Computer Science, Northeastern University"
+- role: "Research Mentor"
+  icon: plane
+  logo: /assets/img/logos/umich-blockm.svg
+  logo_fill: true
+  program: "University of Michigan–Boeing Collaboration Project"
+  org: "Industry-Sponsored Research Project"
+  date: "Aug 2026 – present"
+  project: "Discrete-Event Simulation for Optimal Scheduling of Assembly Processes"
+  mentees:
+    - name: "Eric Tseng"
+      info: "M.S., Industrial and Operations Engineering"
+    - name: "Shreyash Parab"
+      info: "M.S., Industrial and Operations Engineering"
+    - name: "Siddharth Vydyula"
+      info: "M.S., Industrial and Operations Engineering"
+- role: "Research Mentor"
+  icon: flask
+  logo: /assets/img/logos/umich-blockm.svg
+  logo_fill: true
+  program: "University of Michigan"
+  org: "Undergraduate Research Project"
+  date: "Aug 2025 – present"
+  project: "Task-Aware Equivalent Circuit Model Selection for Battery Health Estimation"
+  mentees:
+    - name: "Zhuoxiao Zhang"
+      info: "Senior, Industrial and Operations Engineering"
+    - name: "Xinyu He"
+      info: "Senior, Industrial and Operations Engineering"
+- role: "Research Mentor"
+  icon: users
+  logo: /assets/img/logos/ergonosis.svg
+  logo_fill: true
+  program: "Independent Research Project"
+  org: "UC Berkeley Undergraduate Students · Remote"
+  date: "Jan 2026 – Sep 2026"
+  project: "Agentic Evaluation of AI Agents for Data Matching"
+  mentees:
+    - name: "Soham Kulkarni"
+      info: "Senior, Computer Science, UC Berkeley"
+    - name: "Evan Lee"
+      info: "Senior, Computer Science, UC Berkeley"

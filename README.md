@@ -35,6 +35,7 @@ jekyll serve --livereload
 ## Image credits
 
 - `assets/img/logos/umich-urop.png`: UROP, University of Michigan (provided by site owner).
-- `assets/img/logos/northeastern-seal.png`: Northeastern University seal, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:NU_RGB_seal_R.png) (CC BY-SA 4.0), resized.
+- `assets/img/logos/umich-blockm.svg`: University of Michigan Block M, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Michigan_Wolverines_logo.svg) (public domain).
+- `assets/img/logos/ergonosis.svg`: Ergonosis Inc. tile, drawn for this site in the style of ergonosis.tech (site owner's company).
 
 Logos are trademarks of their institutions and are used here only to identify affiliations.

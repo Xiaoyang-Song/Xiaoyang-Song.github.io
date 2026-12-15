@@ -1,1 +1,1 @@
-<span class="badge">{% include icon.html name="trophy" %}{{ include.text }}</span>
+{% assign parts = include.text | split: ", " %}<span class="badge">{% include icon.html name="trophy" %}{% if parts.size > 1 %}<span class="badge-rank">{{ parts[0] }}</span><span class="badge-what">{{ include.text | remove_first: parts[0] | remove_first: ", " }}</span>{% else %}{{ include.text }}{% endif %}</span>

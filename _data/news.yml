@@ -1,13 +1,26 @@
 # Newest first. `text` supports inline Markdown (links, bold, ...).
+#   place: optional city, shown after the text in its own style
+- date: Nov 2026
+  text: "Invited poster at the **General Motors R&D Spotlight Event 2026**: *StreamNet: A Spatio-Temporal Graph Neural Network for Downstream Dimensional Prediction in Multistage Body Assembly*."
+  place: "Ann Arbor, MI"
+- date: Nov 2026
+  text: "Invited talk at **INFORMS Annual 2026**: *Uncertainty-Aware Digital Twin for Layer-Wise Control of Laser Powder Bed Fusion*."
+  place: "Seattle, WA"
 - date: Nov 2025
-  text: "Presented at the **STAPP Car Crash Conference** in Atlanta and received **3rd Place** in the 2025 STAPP Best Student Paper Competition."
+  text: "Invited talk at the **STAPP Car Crash Conference**: *A Crash Scenario Reconstruction Framework toward Integrative Pedestrian Safety Designs through Data Fusion and Machine Learning*, which received **3rd Place** in the 2025 STAPP Best Student Paper Competition."
+  place: "Atlanta, GA"
 - date: Oct 2025
-  text: "Invited talk at **INFORMS Annual 2025** on quality-ensured in-situ process monitoring with deep CCA."
+  text: "Invited talk at **INFORMS Annual 2025**: *Quality-Ensured In-Situ Process Monitoring with Deep Canonical Correlation Analysis*."
+  place: "Atlanta, GA"
 - date: Jun 2025
-  text: "SEE-OoD won the **2025 IISE QCRE Best Student Paper Competition**!"
+  text: "*SEE-OoD: Supervised Exploration for Enhanced Out-of-Distribution Detection* was named **Winner** of the **2025 IISE QCRE Best Student Paper Competition** at the IISE Annual Conference."
+  place: "Atlanta, GA"
 - date: May 2025
-  text: "Presented SEE-OoD at the Midwest Optimization & Statistical Learning Conference (MO&SL)."
+  text: "Presented *SEE-OoD* at the Midwest Optimization & Statistical Learning Conference (MO&SL)."
+  place: "Evanston, IL"
 - date: Mar 2025
-  text: "Presented SEE-OoD at MSSISS 2025 in Ann Arbor."
+  text: "Presented *SEE-OoD* at the Michigan Student Symposium for Interdisciplinary Statistical Sciences (MSSISS 2025)."
+  place: "Ann Arbor, MI"
 - date: Oct 2024
-  text: "Invited talk at **INFORMS Annual 2024** in Seattle."
+  text: "Invited talk at **INFORMS Annual 2024**: *In-Situ Process Monitoring Using Deep Canonical Correlation Analysis*."
+  place: "Seattle, WA"
