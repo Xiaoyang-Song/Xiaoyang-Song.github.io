@@ -1,4 +1,4 @@
-# Newest first. `gpa` is shown as a highlighted tag. Entries after the first 3 sit behind "Previous education".
+# Newest first. `honors`: short line of academic honors under the school. `gpa` is shown as a highlighted tag. Entries after the first 3 sit behind "Previous education".
 - degree: "Ph.D., Industrial and Operations Engineering"
   school: "University of Michigan, Ann Arbor"
   location: "Ann Arbor, MI"
@@ -14,9 +14,11 @@
   location: "Ann Arbor, MI"
   date: "2020 – 2022"
   gpa: "4.0/4.0"
+  honors: "Highest Distinction (top 0.5%) · James B. Angell Scholar (top 2%)"
 - degree: "Undergraduate Studies, Mathematics"
   school: "University of Wisconsin–Madison"
   location: "Madison, WI"
   note: "Transferred to the University of Michigan"
   date: "2018 – 2020"
   gpa: "4.0/4.0"
+  honors: "University Honors ×4 (top 5%)"

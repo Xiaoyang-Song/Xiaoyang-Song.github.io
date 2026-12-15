@@ -9,7 +9,7 @@
   </div>
   <ul class="profile-links">
     {% comment %}Emails are written into the page reversed and rebuilt by a script, so spam bots that scan the HTML don't see them.{% endcomment %}
-    {% if a.email %}{% assign e = a.email | split: "" | reverse | join: "" %}<li><a href="#" class="js-email email-academic" data-e="{{ e }}">{% include icon.html name="mail" %}<span>Academic Email</span></a></li>{% endif %}
+    {% if a.email %}{% assign e = a.email | split: "" | reverse | join: "" %}<li><a href="#" class="js-email email-academic" data-e="{{ e }}">{% include icon.html name="mail" %}<span>Email</span></a></li>{% endif %}
     {% if a.personal_email %}{% assign e = a.personal_email | split: "" | reverse | join: "" %}<li><a href="#" class="js-email email-personal" data-e="{{ e }}">{% include icon.html name="home" %}<span>Personal Email</span></a></li>{% endif %}
     {% if a.cv and a.cv != "" %}<li><a href="{{ a.cv | relative_url }}">{% include icon.html name="file" %}<span>CV</span></a></li>{% endif %}
     {% if a.google_scholar != "" %}<li><a href="{{ a.google_scholar }}">{% include icon.html name="scholar" %}<span>Google Scholar</span></a></li>{% endif %}

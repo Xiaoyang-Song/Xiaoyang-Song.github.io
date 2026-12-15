@@ -139,7 +139,7 @@ main { max-width: 720px; }
 }
 .profile-name { display: block; margin: 1.25rem 0 .35rem; font-size: 1.5rem; }
 .profile-name::before, .profile-name::after { content: none; }
-.profile-role { margin: 0 0 .35rem; font-weight: 600; font-size: .95rem; color: var(--text); }
+.profile-role { margin: 0 0 .35rem; font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 1.02rem; color: var(--heading); }
 .profile-affil { margin: 0; color: var(--muted); font-size: .9rem; line-height: 1.55; }
 .profile-text { margin-bottom: 1.25rem; }
 .profile-loc {
@@ -234,6 +234,8 @@ main { max-width: 720px; }
   font-size: .74rem; font-weight: 700; line-height: 1.2; font-variant-numeric: tabular-nums;
   background: var(--badge-bg); color: var(--badge-text);
 }
+.edu-honors { font-size: .84rem; color: var(--muted); margin-top: 1px; display: flex; align-items: center; gap: 4px; }
+.edu-honors .icon { width: 12px; height: 12px; color: var(--maize); flex: none; }
 .edu-note { font-size: .84rem; color: var(--faint); font-style: italic; margin-top: 1px; }
 .edu-side { flex: none; display: flex; flex-direction: column; align-items: flex-end; gap: 2px; }
 .edu-date {
@@ -388,14 +390,9 @@ main { max-width: 720px; }
 .pub-prep .chip-status::before { background: transparent; border: 1.5px solid var(--status); width: 4px; height: 4px; }
 .pub .chip.chip-detail {
   border-radius: 4px;
-  color: var(--bg); background: var(--heading); border-color: var(--heading);
+  color: var(--muted); background: transparent; border-color: var(--border);
 }
-.pub .chip.chip-detail em { color: inherit; }
-[data-theme="dark"] .pub .chip.chip-detail {
-  color: var(--heading);
-  background: color-mix(in srgb, var(--heading) 12%, var(--bg));
-  border-color: color-mix(in srgb, var(--heading) 35%, var(--bg));
-}
+.pub .chip.chip-detail em { color: var(--text); }
 .pub .chip.chip-year {
   border-radius: 4px; font-variant-numeric: tabular-nums;
   color: var(--muted); background: var(--bg-soft); border-color: var(--border);
@@ -632,6 +629,11 @@ main h2 + .service-head { margin-top: 0; }
   border-bottom: 1px solid var(--border);
 }
 .service-list li:last-child { border-bottom: 0; }
+.gsi-list li::after { content: ""; display: table; clear: both; }
+.gsi-meta { color: var(--muted); font-size: .92em; }
+.mentor-line { font-size: .9rem; line-height: 1.45; margin-top: 1px; }
+.mentor-line em { font-family: var(--serif); }
+.mentor-label { color: var(--muted); font-weight: 500; }
 .service-list li::before {
   content: ""; position: absolute; left: 0; top: 1.05em; width: 5px; height: 5px; border-radius: 50%; background: var(--maize);
 }

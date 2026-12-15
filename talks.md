@@ -19,6 +19,8 @@ permalink: /talks/
 </ol>
 
 <h2>Awards &amp; Honors</h2>
+{% comment %}Simple = bullets, fancy = cards. Set `design.awards` in _config.yml.{% endcomment %}
+{% if site.design.awards == "fancy" %}
 <ul class="awards" data-collapse="4" data-label="awards">
 {% for a in site.data.awards %}
   <li class="award{% if a.highlight %} award-hl{% endif %}">
@@ -31,3 +33,10 @@ permalink: /talks/
   </li>
 {% endfor %}
 </ul>
+{% else %}
+<ul class="service-list gsi-list">
+{% for a in site.data.awards %}
+  <li><span class="news-place">{{ a.year }}</span><strong>{{ a.title }}</strong>, {{ a.org }}</li>
+{% endfor %}
+</ul>
+{% endif %}

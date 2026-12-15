@@ -71,7 +71,7 @@ My research focuses on trustworthy machine learning and artificial intelligence 
 <ul class="edu" data-collapse="3" data-label="education">
 {% for e in site.data.education %}
   <li>
-    <div class="edu-main"><div class="edu-degree">{{ e.degree }}</div><div class="edu-school">{{ e.school }}{% if e.gpa %}<span class="gpa">GPA {{ e.gpa }}</span>{% endif %}</div>{% if e.note %}<div class="edu-note">{{ e.note }}</div>{% endif %}</div>
+    <div class="edu-main"><div class="edu-degree">{{ e.degree }}</div><div class="edu-school">{{ e.school }}{% if e.gpa %}<span class="gpa">GPA {{ e.gpa }}</span>{% endif %}</div>{% if e.honors %}<div class="edu-honors">{% include icon.html name="star" %}{{ e.honors }}</div>{% endif %}{% if e.note %}<div class="edu-note">{{ e.note }}</div>{% endif %}</div>
     <div class="edu-side"><span class="edu-date">{{ e.date }}</span>{% if e.location %}<span class="talk-loc">{% include icon.html name="pin" %}{{ e.location }}</span>{% endif %}</div>
   </li>
 {% endfor %}

@@ -1,4 +1,5 @@
 # Newest first. The first 4 are shown; the rest sit behind "Previous awards".
+# Undergraduate honors live in education.yml (`honors`).
 #   icon:      trophy | medal | star | ribbon | plane
 #   highlight: true -> gold card (use for the most important awards)
 - title: "Winner"
@@ -19,15 +20,3 @@
   org: "Rackham Graduate School, University of Michigan"
   year: "2023"
   icon: ribbon
-- title: "Highest Distinction"
-  org: "University of Michigan, Class of 2022 · top 0.5%"
-  year: "2022"
-  icon: star
-- title: "James B. Angell Scholar"
-  org: "University of Michigan · top 2%"
-  year: "2022"
-  icon: star
-- title: "University Honors ×4"
-  org: "University of Wisconsin–Madison · top 5%"
-  year: "2018–2020"
-  icon: star

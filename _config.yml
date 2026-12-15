@@ -16,7 +16,7 @@ author:
   department: Industrial and Operations Engineering
   avatar: /assets/img/profile.jpg
   email: xysong@umich.edu # academic contact
-  personal_email: xysong25@gmail.com # personal contact
+  # personal_email: xysong25@gmail.com # hidden for now; uncomment to show it in the sidebar again
   cv: "" # when ready: put the PDF at assets/files/cv.pdf, set this to /assets/files/cv.pdf, and re-add CV to nav
   # Leave any link blank ("") to hide it.
   google_scholar: "https://scholar.google.com/citations?user=qu1kldYAAAAJ&hl=en"
@@ -37,6 +37,14 @@ nav:
     url: /teaching/
 
 # Number of news items shown on the home page before "Show all"
+# Section design, set per section: "simple" = plain bullet list, "fancy" = cards with logos/icons.
+# Restart `jekyll serve` after changing.
+design:
+  awards: simple      # Talks & Awards page: Awards & Honors
+  gsi: simple         # Teaching page: Graduate Student Instructor
+  mentoring: fancy   # Teaching page: Mentoring
+  service: fancy     # Teaching page: Conference Service
+
 news_limit: 5
 
 markdown: kramdown
